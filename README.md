@@ -1,14 +1,22 @@
-# Сведа — brand kit
+# Sveda — brand kit
 
-Identidad visual de **Сведа** (Sveda): logo, colores, tipografías y guía de uso.
+![Vista previa del kit](vista-previa.png)
 
-Estado: **ronda 1 de logo** (exploración). Los bocetos están en `concepts/`.
+Identidad visual de **Sveda** (Сведа · Σβέντα): un asistente personal que funciona en la mensajería.
 
-Cuando esté cerrado, aquí habrá:
-
-- `logo/`: SVG vectorial y PNG (positivo, negativo, monocromo), símbolo y logotipo
-- `color/`: paleta con HEX, RGB y CMYK
-- `type/`: tipografías (todas con licencia libre OFL) y su licencia
-- `GUIA.md`: cómo usarlo y cómo no
+| Carpeta | Qué hay |
+|---|---|
+| [`logo/`](logo) | Símbolo y logotipos en SVG y PNG: positivo, negativo, blanco y una tinta; en latín, cirílico y griego |
+| [`icono/`](icono) | Icono de app, foto de perfil y favicon |
+| [`color/`](color/README.md) | Paleta con HEX, RGB y CMYK, más variables CSS y JSON |
+| [`tipografia/`](tipografia/README.md) | Zen Maru Gothic (licencia OFL) |
+| [`GUIA.md`](GUIA.md) | **Cómo usar la marca y qué no hacer** |
+| [`concepts/`](concepts) | Bocetos de la exploración (histórico, no usar) |
+| [`tools/build.py`](tools/build.py) | Script que genera todo el kit |
 
 Сведа — от „сведение“ и старобългарското *свѣдѣти*, „да знаеш“.
+
+## Licencia
+
+- **Logo, símbolo y nombre:** © 2026 Sveda. Todos los derechos reservados. Se pueden usar para referirse a Sveda siguiendo la [guía](GUIA.md).
+- **Tipografía:** Zen Maru Gothic, SIL OFL 1.1 (ver [`tipografia/OFL.txt`](tipografia/OFL.txt)).

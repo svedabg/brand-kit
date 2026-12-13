@@ -1,0 +1,87 @@
+[
+  {
+    "id": "tinta",
+    "nombre": "Tinta",
+    "hex": "#1F2B36",
+    "rgb": [
+      31,
+      43,
+      54
+    ],
+    "cmyk_aprox": [
+      43,
+      20,
+      0,
+      79
+    ],
+    "uso": "Texto y fondos oscuros"
+  },
+  {
+    "id": "papel",
+    "nombre": "Papel",
+    "hex": "#F4F1EA",
+    "rgb": [
+      244,
+      241,
+      234
+    ],
+    "cmyk_aprox": [
+      0,
+      1,
+      4,
+      4
+    ],
+    "uso": "Fondo de web y documentos"
+  },
+  {
+    "id": "coral",
+    "nombre": "Coral",
+    "hex": "#FF5A36",
+    "rgb": [
+      255,
+      90,
+      54
+    ],
+    "cmyk_aprox": [
+      0,
+      65,
+      79,
+      0
+    ],
+    "uso": "Icono, botones y guiño sobre claro"
+  },
+  {
+    "id": "blanco",
+    "nombre": "Blanco",
+    "hex": "#FFFFFF",
+    "rgb": [
+      255,
+      255,
+      255
+    ],
+    "cmyk_aprox": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "uso": "Logo sobre coral y sobre tinta"
+  },
+  {
+    "id": "melocoton",
+    "nombre": "Melocotón",
+    "hex": "#FFC9B5",
+    "rgb": [
+      255,
+      201,
+      181
+    ],
+    "cmyk_aprox": [
+      0,
+      21,
+      29,
+      0
+    ],
+    "uso": "Fondos suaves e ilustración"
+  }
+]
