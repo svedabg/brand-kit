@@ -19,7 +19,7 @@ FONT = os.path.join(ROOT, "tipografia", "MPLUSRounded1c-Bold.ttf")
 PALETA = [
     ("tinta", "Tinta", "#1F2B36", "Texto y fondos oscuros"),
     ("papel", "Papel", "#F4F1EA", "Fondo de web y documentos"),
-    ("coral", "Coral", "#FF5A36", "Icono, botones y guiño sobre claro"),
+    ("coral", "Coral", "#FF5A36", "Solo detalles: el guiño, focos y marcas pequeñas; icono del bot de avisos"),
     ("blanco", "Blanco", "#FFFFFF", "Logo sobre coral y sobre tinta"),
     ("melocoton", "Melocotón", "#FFC9B5", "Fondos suaves e ilustración"),
 ]
@@ -177,7 +177,7 @@ def main():
         p = escribir(f"logo/svg/sveda-latin-vertical-{ver}.svg", lockup_v("Sveda", ver))
         png(p, f"logo/png/sveda-latin-vertical-{ver}.png", height=800)
 
-    for fondo in ("coral", "tinta", "papel"):
+    for fondo in ("tinta", "blanco", "papel", "coral"):
         p = escribir(f"icono/app-{fondo}.svg", icono_app(fondo, "cuadrado"))
         for size in (1024, 512, 180):
             png(p, f"icono/png/app-{fondo}-{size}.png", width=size)
@@ -219,7 +219,7 @@ def main():
     s = 3.2
     parts.append(f'<g transform="translate(110 120) scale({s})">{simbolo(C["tinta"], C["tinta"], C["coral"])}</g>')
     parts.append(f'<path transform="translate({110 + 62 * s} {120 + 44 * s})" d="{d}" fill="{C["tinta"]}"/>')
-    tiles = [("coral", "blanco"), ("tinta", "negativo"), ("blanco", "positivo")]
+    tiles = [("tinta", "negativo"), ("blanco", "positivo"), ("coral", "blanco")]
     for i, (bg, ver) in enumerate(tiles):
         x = 110 + i * 250
         b, e, w_, _ = VERSIONES[ver]

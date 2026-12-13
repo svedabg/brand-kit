@@ -14,7 +14,7 @@ El símbolo es una **С-bocadillo**: la С de Сведа dibujada como un bocadi
 | Logotipo vertical | `logo/svg/sveda-latin-vertical-*.svg` |
 | Logotipo en cirílico | `logo/svg/sveda-cirilico-horizontal-*.svg` |
 | Logotipo en griego | `logo/svg/sveda-griego-horizontal-*.svg` (ver punto 4) |
-| Icono de app y foto de perfil | `icono/` |
+| Icono de app y foto de perfil | `icono/`: **principales `app-tinta` y `app-blanco`** (y sus `avatar-*`); `coral` solo para el bot de avisos |
 | Favicon | `icono/favicon.svg`, `icono/png/favicon-*.png` |
 
 Todo está en SVG (vector, para cualquier tamaño) y en PNG con fondo transparente.
@@ -55,14 +55,14 @@ Paleta completa con HEX, RGB y CMYK en [`color/`](color/README.md).
 |---|---|---|
 | Tinta | `#1F2B36` | Texto y fondos oscuros |
 | Papel | `#F4F1EA` | Fondo de web y documentos |
-| Coral | `#FF5A36` | Icono, botones y guiño sobre claro |
+| Coral | `#FF5A36` | Solo detalles: guiño, focos, marcas pequeñas |
 | Blanco | `#FFFFFF` | Logo sobre coral y sobre tinta |
 | Melocotón | `#FFC9B5` | Fondos suaves e ilustración |
 
 Reparto:
-- **Coral** para lo que tiene que destacar: el icono en la lista de chats, el botón principal.
-- **Tinta y papel** para todo lo demás.
-- El coral nunca se usa para textos largos.
+- **Tinta, papel y blanco** llevan la marca: iconos, botones, fondos y texto.
+- **Coral** solo en detalles pequeños: el guiño, el foco de un campo, una marca de estado. Nunca en botones grandes, fondos ni textos largos.
+- Iconos principales: **tinta** (cuerpo papel, guiño coral) y **blanco** (cuerpo tinta, guiño coral). El icono coral se reserva para el bot de avisos.
 
 ## 6. Tipografía
 
