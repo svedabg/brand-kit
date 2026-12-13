@@ -19,7 +19,7 @@ FONT = os.path.join(ROOT, "tipografia", "MPLUSRounded1c-Bold.ttf")
 PALETA = [
     ("tinta", "Tinta", "#1F2B36", "Texto y fondos oscuros"),
     ("papel", "Papel", "#F4F1EA", "Fondo de web y documentos"),
-    ("coral", "Coral", "#FF5A36", "Solo detalles: el guiño, focos y marcas pequeñas; icono del bot de avisos"),
+    ("coral", "Coral", "#FF5A36", "Solo detalles: el guiño, focos y marcas pequeñas; icono del bot de avisos y favicon del admin"),
     ("blanco", "Blanco", "#FFFFFF", "Logo sobre coral y sobre tinta"),
     ("melocoton", "Melocotón", "#FFC9B5", "Fondos suaves e ilustración"),
 ]
@@ -144,6 +144,18 @@ def icono_app(fondo="coral", forma="cuadrado"):
     return svg(1024, 1024, shape + g)
 
 
+def favicon_cuadrado(fondo):
+    """Favicon de pestaña: cuadrado de 64 con poco margen; el símbolo ocupa ~88 % del alto para leerse a 16 px."""
+    bg = C[fondo]
+    ver = "blanco" if fondo == "coral" else "negativo"
+    body, eye, wink, _ = VERSIONES[ver]
+    s = 64 * 0.88 / (SYM_BOX[3] - SYM_BOX[1])
+    cxs = (SYM_BOX[0] + SYM_BOX[2]) / 2
+    cys = (SYM_BOX[1] + SYM_BOX[3]) / 2
+    g = f'<g transform="translate({32 - cxs * s:.2f} {32 - cys * s:.2f}) scale({s:.4f})">{simbolo(body, eye, wink)}</g>'
+    return svg(64, 64, f'<rect width="64" height="64" rx="12" fill="{bg}"/>' + g)
+
+
 def escribir(rel, contenido):
     p = os.path.join(ROOT, rel)
     os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -186,6 +198,10 @@ def main():
     fav = escribir("icono/favicon.svg", solo_simbolo("positivo"))
     for size in (16, 32, 48):
         png(fav, f"icono/png/favicon-{size}.png", width=size)
+    for fondo in ("tinta", "coral"):
+        p = escribir(f"icono/favicon-{fondo}.svg", favicon_cuadrado(fondo))
+        for size in (16, 32, 48):
+            png(p, f"icono/png/favicon-{fondo}-{size}.png", width=size)
 
     # paleta
     def rgb(h):
