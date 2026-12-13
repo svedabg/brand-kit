@@ -14,7 +14,7 @@ El símbolo es una **С-bocadillo**: la С de Сведа dibujada como un bocadi
 | Logotipo vertical | `logo/svg/sveda-latin-vertical-*.svg` |
 | Logotipo en cirílico | `logo/svg/sveda-cirilico-horizontal-*.svg` |
 | Logotipo en griego | `logo/svg/sveda-griego-horizontal-*.svg` (ver punto 4) |
-| Icono de app y foto de perfil | `icono/`: **principales `app-tinta` y `app-blanco`** (y sus `avatar-*`); `coral` solo para el bot de avisos y el admin. Favicon de pestaña: `favicon-tinta` (web) y `favicon-coral` (admin) |
+| Icono de app y foto de perfil | `icono/`: **principales `app-tinta` y `app-blanco`** (y sus `avatar-*`); `coral` solo para el bot de avisos y el admin. Favicon de pestaña: `favicon-coral` en todas las webs (y el admin) |
 | Favicon | `icono/favicon.svg`, `icono/png/favicon-*.png` |
 
 Todo está en SVG (vector, para cualquier tamaño) y en PNG con fondo transparente.
@@ -62,7 +62,7 @@ Paleta completa con HEX, RGB y CMYK en [`color/`](color/README.md).
 Reparto:
 - **Tinta, papel y blanco** llevan la marca: iconos, botones, fondos y texto.
 - **Coral** solo en detalles pequeños: el guiño, el foco de un campo, una marca de estado. Nunca en botones grandes, fondos ni textos largos.
-- Iconos principales: **tinta** (cuerpo papel, guiño coral) y **blanco** (cuerpo tinta, guiño coral). El icono coral se reserva para el bot de avisos y el panel de admin (favicon). Los favicons de pestaña (`favicon-tinta`, `favicon-coral`) llevan el símbolo grande, casi sin margen, para que se lea a 16 px.
+- Iconos principales: **tinta** (cuerpo papel, guiño coral) y **blanco** (cuerpo tinta, guiño coral). El icono coral se reserva para el bot de avisos y el favicon de las webs. El favicon de pestaña de todas las webs es `favicon-coral` (`favicon-tinta` queda como alternativa); lleva el símbolo grande, casi sin margen, para que se lea a 16 px.
 
 ## 6. Tipografía
 

@@ -19,7 +19,7 @@ FONT = os.path.join(ROOT, "tipografia", "MPLUSRounded1c-Bold.ttf")
 PALETA = [
     ("tinta", "Tinta", "#1F2B36", "Texto y fondos oscuros"),
     ("papel", "Papel", "#F4F1EA", "Fondo de web y documentos"),
-    ("coral", "Coral", "#FF5A36", "Solo detalles: el guiño, focos y marcas pequeñas; icono del bot de avisos y favicon del admin"),
+    ("coral", "Coral", "#FF5A36", "Solo detalles: el guiño, focos y marcas pequeñas; icono del bot de avisos y favicon de las webs"),
     ("blanco", "Blanco", "#FFFFFF", "Logo sobre coral y sobre tinta"),
     ("melocoton", "Melocotón", "#FFC9B5", "Fondos suaves e ilustración"),
 ]
