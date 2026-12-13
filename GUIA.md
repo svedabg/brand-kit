@@ -66,9 +66,9 @@ Reparto:
 
 ## 6. Tipografía
 
-**Zen Maru Gothic**, con licencia libre SIL OFL 1.1.
+**M PLUS Rounded 1c**, con licencia libre SIL OFL 1.1.
 - Tiene terminaciones redondas, como el trazo del logo.
-- Cubre latín, cirílico y griego.
+- Cubre todos los idiomas de Sveda: latín con diacríticos (esloveno, serbio y croata latino: č š ž đ ć), cirílico (búlgaro, serbio, ruso, ucraniano) y griego.
 - Archivos y licencia en [`tipografia/`](tipografia/README.md).
 
 | Peso | Uso |
@@ -77,7 +77,7 @@ Reparto:
 | Medium (500) | Botones y destacados |
 | Regular (400) | Texto |
 
-Para la web, desde Google Fonts: `family=Zen+Maru+Gothic:wght@400;500;700`. Respaldo: `system-ui, sans-serif`.
+En la web de Sveda la fuente se aloja en el propio servidor, sin Google Fonts. Respaldo: `system-ui, sans-serif`.
 
 El nombre del logo **no se escribe con la fuente**: usa siempre los SVG, porque ya están convertidos a vector y bien espaciados.
 
@@ -92,7 +92,7 @@ El nombre del logo **no se escribe con la fuente**: usa siempre los SVG, porque 
 
 ## 8. Regenerar el kit
 
-Todo sale de [`tools/build.py`](tools/build.py), a partir de la geometría del símbolo y de Zen Maru Gothic:
+Todo sale de [`tools/build.py`](tools/build.py), a partir de la geometría del símbolo y de M PLUS Rounded 1c:
 
 ```
 pip install fonttools   # y tener hb-shape (harfbuzz) y rsvg-convert (librsvg)

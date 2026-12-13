@@ -13,7 +13,7 @@ from fontTools.pens.transformPen import TransformPen
 from fontTools.ttLib import TTFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FONT = os.path.join(ROOT, "tipografia", "ZenMaruGothic-Bold.ttf")
+FONT = os.path.join(ROOT, "tipografia", "MPLUSRounded1c-Bold.ttf")
 
 # ---------- paleta A+B ----------
 PALETA = [
@@ -62,11 +62,11 @@ def simbolo(body, eye, wink):
 SYM_BOX = (4.5, 3.5, 58.5, 63.0)  # x0, y0, x1, y1
 
 
-# ---------- nombre en vectores (Zen Maru Gothic Bold) ----------
+# ---------- nombre en vectores (M PLUS Rounded 1c Bold) ----------
 _font = TTFont(FONT)
 _gs = _font.getGlyphSet()
 UPM = _font["head"].unitsPerEm
-CAP = _font["OS/2"].sCapHeight
+CAP = getattr(_font["OS/2"], "sCapHeight", 0) or _font["glyf"]["H"].yMax  # versiones antiguas de OS/2 no la traen
 
 
 def nombre(texto, cap_px):
